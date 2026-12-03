@@ -12,7 +12,7 @@ pub mod lib {
         fn path(&self) -> String {
             match self {
                 DataSource::Example(n) => format!("data/examples/{}.txt", n),
-                DataSource::Input(n) => format!("data/input/{}.txt", n)
+                DataSource::Input(n) => format!("data/inputs/{}.txt", n)
             }
         }
 
